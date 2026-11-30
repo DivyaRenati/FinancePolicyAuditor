@@ -1,0 +1,54 @@
+[
+  {
+    "claim_id": "INV-2026-1042",
+    "claim_type": "invoice",
+    "vendor": "CloudScale Hosting Inc.",
+    "vendor_verified": true,
+    "category": "software",
+    "amount_usd": 1850.0,
+    "po_number": "PO-88412",
+    "receipt_attached": true,
+    "approver_role": "Manager",
+    "days_since_transaction": 10,
+    "description": "Monthly production cloud infrastructure hosting per SOW-2026-04. Three-way match completed."
+  },
+  {
+    "claim_id": "INV-2026-1088",
+    "claim_type": "invoice",
+    "vendor": "Apex Advisory Partners LLC",
+    "vendor_verified": false,
+    "category": "consulting",
+    "amount_usd": 12500.0,
+    "po_number": "",
+    "receipt_attached": true,
+    "approver_role": "Manager",
+    "days_since_transaction": 12,
+    "description": "Emergency Q4 strategy consulting engagement. Vendor newly engaged last week; no PO issued yet."
+  },
+  {
+    "claim_id": "EXP-2026-3091",
+    "claim_type": "expense",
+    "vendor": "SkyLine Airlines & Bistro",
+    "vendor_verified": true,
+    "category": "travel",
+    "amount_usd": 1420.0,
+    "po_number": "",
+    "receipt_attached": false,
+    "approver_role": "Manager",
+    "days_since_transaction": 45,
+    "description": "3-hour domestic business class flight to Chicago plus team dinner with $120 alcohol tab."
+  },
+  {
+    "claim_id": "INV-2026-1105",
+    "claim_type": "invoice",
+    "vendor": "Metro Office Supplies",
+    "vendor_verified": true,
+    "category": "supplies",
+    "amount_usd": 980.0,
+    "po_number": "",
+    "receipt_attached": true,
+    "approver_role": "Manager",
+    "days_since_transaction": 5,
+    "description": "Split invoice #2 of 3 for $2,940 ergonomic desk order to stay under the $1,000 PO threshold."
+  }
+]
