@@ -23,6 +23,12 @@ Invoice / Expense Claim
   [5. Critic Agent]        ──► Verifies citations & blocks unsafe APPROVE on HIGH violations (self-corrects)
 ```
 
+## Inputs and outputs
+
+**Input** (`ClaimInput`, entered in the Streamlit UI; examples in `data/sample_claims.json`): required `vendor`, `amount_usd`, `description`. Optional: `claim_id`, `claim_type` (invoice or expense), `vendor_verified`, `category`, `po_number`, `receipt_attached`, `approver_role`, `days_since_transaction`. Policies are read from `data/policies/*.md`.
+
+**Output** (`AuditDecision`): `verdict` (APPROVE, FLAG_FOR_REVIEW or REJECT), `risk_score` 0-100, executive summary, cited policy ids, remediation steps, and the compliance findings with severity.
+
 ## Setup
 
 ```powershell
